@@ -1,0 +1,12 @@
+Ang pinakamahirap sa akin ay ang pag-isip kung ano ang pwedeng magkamali
+sa inputs. Normal case lang ang naisip ko noong una, yung sapat ang
+stock. Pagkatapos, natutunan kong pwedeng invalid ang request (negative,
+decimal, o maling type) o infected ang source, kaya kailangan ng maraming
+checks.
+
+Natutunan ko rin na mahalaga ang order ng checks. Una kong vine-validate
+ang inputs, tapos chine-check kung infected ang source, tapos kung sapat
+ang stock. Ginamit ko ang "Number.isSafeInteger   ()" para i-reject ang
+decimals at maling values. Mas madaling basahin ang early return kaysa sa
+maraming nested na if. Sinubukan ko ang iba't ibang values para makita
+ang bawat message.
