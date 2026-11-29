@@ -1,0 +1,12 @@
+Mas mahirap ang activity na ito kasi array ng counts ang data, kaya
+kailangan ko ng loops. Ang unang idea ko ay mag-calculate habang
+nagche-check ng bawat count, pero kapag may bad value sa gitna (gaya ng
+-1), half-finished ang report. Inayos ko ito sa pamamagitan ng
+pag-validate muna ng lahat ng count sa unang loop, at saka lang
+magka-calculate sa pangalawang loop kapag valid na ang lahat.
+
+Kinailangan ko ring i-handle ang special cases: empty array, daily
+requirement na 0 (na magiging divide by zero), at message na nagsasabi
+kung aling shelter ang may maling value. Nakatulong ang index i + 1 para
+maipakita ang shelter number sa user. Sinubukan ko ang mga sample
+datasets para ma-check ang bawat case.

@@ -1,0 +1,13 @@
+/*
+Sa umpisa, hindi ko alam kung paano makuha ang complete days. Akala ko
+i-divide ko lang ang units sa daily demand, pero nagka-decimal ako gaya
+ng 3.12 days. Natutunan ko na ang Mathfloor ay nagro-round down, kaya
+complete days lang ang lalabas. Nakakalito rin ang leftover. Ang ginawa
+ko, minultiply ko ang complete days sa daily demand, tapos ibinawas ko
+ito sa total units.
+
+Inulit ko rin ang parehong code para sa water at food, kaya kailangan
+kong mag-ingat na palitan ang bawat variable  waterUnits, foodUnits
+para hindi sila maghalo. Sa susunod, gusto kong iwasan ang pagkokopya ng
+code, kaya malaking tulong ang functions.
+*/
